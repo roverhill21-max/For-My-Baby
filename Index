@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Yannie ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffaf5;
+  color: #4a3f3f;
+  text-align: center;
+}
+
+section {
+  padding: 70px 20px;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  color: #d46a6a;
+  margin-bottom: 15px;
+}
+
+.letter {
+  max-width: 650px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.photo {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #d46a6a;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+footer {
+  padding: 40px;
+  background: #fff0f0;
+  font-style: italic;
+}
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 18px;
+  color: rgba(212,106,106,0.4);
+  animation: float 8s linear infinite;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section>
+  <h1>For Yannie ❤️</h1>
+  <p>Distance separates us, but this is my way of keeping you close.</p>
+</section>
+
+<section>
+  <h2>This Is for You</h2>
+  <p class="letter">
+    Yannie, you are strong, independent, warm, and genuinely beautiful.
+    Your smile stays with me longer than distance ever could.
+    This page is my quiet reminder that you are deeply loved.
+  </p>
+</section>
+
+<section>
+  <h2>Moments I Hold Onto</h2>
+  <div class="gallery">
+    <!-- Replace these later with your own direct image links -->
+    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" class="photo">
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" class="photo">
+    <img src="https://images.unsplash.com/photo-1520813792240-56fc4a3765a7" class="photo">
+  </div>
+</section>
+
+<section>
+  <h2>One Last Thing…</h2>
+  <button onclick="reveal()">Open This</button>
+  <p id="secret" class="hidden">
+    Yannie, wherever we are in the world, my heart finds its way back to you.
+  </p>
+</section>
+
+<footer>
+  Always yours, from afar ❤️
+</footer>
+
+<script>
+function reveal() {
+  document.getElementById("secret").style.display = "block";
+}
+
+for (let i = 0; i < 15; i++) {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = 6 + Math.random() * 6 + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
